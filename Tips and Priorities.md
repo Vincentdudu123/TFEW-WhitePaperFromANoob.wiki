@@ -1,1 +1,0 @@
-This document lists tips when levelling 
