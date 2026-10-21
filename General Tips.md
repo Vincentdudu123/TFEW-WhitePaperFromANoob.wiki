@@ -1,5 +1,4 @@
 This document lists some general tips if you want to level as soon as possible during your journey in TFEW.
-## General Tips
 
 1. Be Patient!
 2. At the beginning of your TFEW career, focus on **events** rather than war performance. Reaching **z15 in mayhem mode** and scoring **37.5k** have higher priority.
