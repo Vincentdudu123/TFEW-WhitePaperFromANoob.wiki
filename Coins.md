@@ -7,3 +7,5 @@ Therefore they are very valuable resources and needs to be taken good care of.
 3. Don't spend on any skips (building, bots, squad cooldown)
 4. Don't spend on getting fuel cells unless it is intended to do so (getting 70k or 100k for example)
 5. If you get all build bots and research lab spots, it is recommended to use coins for power levelling bots during mayhem [event](Event.md).
+
+[Content-List](TFEW-From%20Beginner%20to%20Giving%20Up.md)
