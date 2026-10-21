@@ -1,12 +1,13 @@
-It was recommended in [[General Tips]] that the priority of upgrading your scanner/radar to lvl13 and maintain lvl13 for a very long time. Here is why.
+It was recommended in [[Introduction]] that the priority of upgrading your scanner/radar to lvl13 and maintain lvl13 for a very long time. Here is why.
 
 ## Weekend events
+
 There are several types of weekend events in TFEW, like the normal event, the mayhem event. 
 
 - The normal event is a bit boring but you need to watch those which give you **prime shards** as rewards. You need tons of them to unlock **prime cores** for bots (unlock with HQ16), **defensive prime cores** (unlocked with HQ17) for defense buildings, which are pretty useful for battles in alliance war.
 ![](images/IMG_0271.png)
 
-![](IMG_0270.png)
+![](images/IMG_0270.png)
 
 - The mayhem event is the event when you can use 15 fuel cells (FCs) for a battle while gaining tripple XP for a bot. In a mayhem event you can fight zone with a level which is your scanner level +2. In other words, if your scanner level is 13, you can reach z15 (25000 zone). And if you challenge zone with a level of your scanner level +2, you gain extra XP for your bot. Imagine if you have scanner lvl 14, you need to finish z16/z17 to gain extra XP.
 

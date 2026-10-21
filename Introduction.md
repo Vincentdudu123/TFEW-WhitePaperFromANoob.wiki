@@ -1,3 +1,8 @@
+
+
+
+## General Tips
+
 This document lists some general tips if you want to level as soon as possible during your journey in TFEW.
 
 1. Be Patient!
