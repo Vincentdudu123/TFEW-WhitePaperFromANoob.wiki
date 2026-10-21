@@ -8,8 +8,9 @@ CapNoShoot - Armada One
 This guide only applies for f2p and little spender players. If you are a whale, do whatever you want.
 ## Content List
 
-1. [[General Tips]]
-2. [[Bots and Squad]]
-3. [[Resources]]
-4. [[Abbreviations]]
-5. [[Reference]]
+1. [[Know your goals at different phases]]
+2. [[General Tips]]
+3. [[Bots and Squad]]
+4. [[Resources]]
+5. [[Abbreviations]]
+6. [[Reference]]
