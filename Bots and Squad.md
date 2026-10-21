@@ -45,4 +45,4 @@ Recommended bots
 
 
 
-[[TFEW-From Beginner to Giving Up|Content-List]]
+[[TFEW-From Beginner to Giving Up]]
