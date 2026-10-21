@@ -5,7 +5,7 @@ This is where the magic of the game starts. Like WoW, a normal squad consists of
 - DPS role: can be jet/gunner/special type bot, mainly doing huge damages
 - Supporting role: e.g. Overload with its 11 ability giving additional hack immunity to the surrounding bots.
 
-## Bots
+## Offensive Bots
 
 ### Event focused
 
