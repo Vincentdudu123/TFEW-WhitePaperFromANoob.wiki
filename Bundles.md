@@ -4,4 +4,4 @@ There are several bundles I would recommend to buy:
 - Action Bundle: gives you coins, xxxxxxx
 - Double Coin Bundle
 
-[Content-List](TFEW-From%20Beginner%20to%20Giving%20Up.md)
+[[Content-List]]

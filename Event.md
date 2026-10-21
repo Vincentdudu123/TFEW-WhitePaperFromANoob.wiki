@@ -43,4 +43,4 @@ P.S. version 31 fixes the raid glitch so give your best to attack! (You can try 
 
 
 
-[Content-List](TFEW-From%20Beginner%20to%20Giving%20Up.md)
+[[Content-List]]

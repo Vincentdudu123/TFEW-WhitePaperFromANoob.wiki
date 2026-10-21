@@ -7,10 +7,10 @@ This document lists some general tips if you want to level as soon as possible d
 4. Get all **five** building bots and **four** research lab slots as soon as you can (use coins and z-energon when you have the chance)
 5. Upgrade your HQ (send two/three star bots to lvl21 as well) & resource (energon and alloy) storage
 6. Upgrade your research lab
-7. Keep your research lab (more tips in [Bots and Squad](Bots%20and%20Squad.md)) /build bots always busy
+7. Keep your research lab (more tips in [[Bots and Squad]]) /build bots always busy
 8. Upgrade your scanner/radar to lvl 13
 9. Don't upgrade your wall at the beginning.
 
 
 
-[Content-List](TFEW-From%20Beginner%20to%20Giving%20Up.md)
+[[Content-List]]

@@ -9,7 +9,7 @@ This is where the magic of the game starts. Like WoW, a normal squad consists of
 
 ### Event focused
 
-As explained in [Event](Event.md), z15 should be not that hard to beat. In general, one should have no problem if he use a tank and a healer and several dps on the squad. But here for event, some AOE bots are more preferable:
+As explained in [[Event]], z15 should be not that hard to beat. In general, one should have no problem if he use a tank and a healer and several dps on the squad. But here for event, some AOE bots are more preferable:
 
 - Leo Prime/Tasmania Kid/Rust Dust
 
@@ -45,4 +45,4 @@ Recommended bots
 
 
 
-[Content-List](TFEW-From%20Beginner%20to%20Giving%20Up.md)
+[[Content-List]]
