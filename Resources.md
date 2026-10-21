@@ -19,13 +19,13 @@ Important resource! Z-Energon is used for unlocking research lab slot, upgrading
 
 Can be obtained either using shanix or doing elimination mode battles every week.
 
-### Ore-13
+## Ore-13
 
 Used to activate combiner. Especially needed during power leveling or during high profile war.
 
 Can be obtained using shanix.
 
-### Sparks
+## Sparks
 
 Used for upgrading bot's ability, primes, combat level, combiner. 
 
