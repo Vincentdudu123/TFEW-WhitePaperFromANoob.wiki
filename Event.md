@@ -1,4 +1,4 @@
-It was recommended in [[Introduction]] that the priority of upgrading your scanner/radar to lvl13 and maintain lvl13 for a very long time. Here is why.
+It was recommended in [[General Tips]] that the priority of upgrading your scanner/radar to lvl13 and maintain lvl13 for a very long time. Here is why.
 
 ## Weekend events
 
