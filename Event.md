@@ -4,7 +4,7 @@ It was recommended in [[General Tips]] that the priority of upgrading your scann
 There are several types of weekend events in TFEW, like the normal event, the mayhem event. 
 
 - The normal event is a bit boring but you need to watch those which give you **prime shards** as rewards. You need tons of them to unlock **prime cores** for bots (unlock with HQ16), **defensive prime cores** (unlocked with HQ17) for defense buildings, which are pretty useful for battles in alliance war.
-![](IMG_0271.png)
+![](images/IMG_0271.png)
 
 ![](IMG_0270.png)
 
