@@ -15,10 +15,10 @@ As explained in [[Event]], z15 should be not that hard to beat. In general, one 
 
 ### War focused
 
-In the current build which I learned I would recommend to take the following the squad for your **war** team:
+In the current build which I learned I would recommend taking the following formation for your **war** team:
 
-- Tank: Pipes, Grimlock, Armada Scavenger, Ironhide
-- Sac (Supporting role): Rook, Kup
+- Tank: Pipes/Grimlock/Armada Scavenger/Ironhide
+- Sac (Supporting role): Rook/Kup
 - AOE1 (Path builder): Leo Prime/Tasmania Kid
 - Single Target Terminator: SG Jetfire/Powerglide/Roadbuster
 - AOE2: Air Raid/Brainstorm
