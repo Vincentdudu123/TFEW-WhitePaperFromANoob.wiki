@@ -4,4 +4,14 @@ There are several bundles I would recommend to buy:
 - Action Bundle: gives you coins, xxxxxxx
 - Double Coin Bundle
 
+## Here is the split up of each bundles
+
+### Merc2017's Picks
+
+9.99€
+![](images/截屏2026-10-22%2022.15.37.png)
+If we only count 5 star shards:
+
+
+
 [[TFEW-From Beginner to Giving Up]]
