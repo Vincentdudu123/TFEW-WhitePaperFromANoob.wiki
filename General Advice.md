@@ -13,4 +13,4 @@ This document lists some general tips if you want to level as soon as possible d
 
 
 
-[[TFEW-From Beginner to Giving Up]]
+[[Front Page]]

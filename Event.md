@@ -1,4 +1,4 @@
-It was recommended in [[General Tips]] that the priority of upgrading your scanner/radar to lvl13 and maintain lvl13 for a very long time. Here is why.
+It was recommended in [[General Advice]] that the priority of upgrading your scanner/radar to lvl13 and maintain lvl13 for a very long time. Here is why.
 
 ## Weekend events
 
@@ -44,4 +44,4 @@ P.S. version 31 fixes the raid glitch so give your best to attack! (You can try 
 
 
 
-[[TFEW-From Beginner to Giving Up]]
+[[Front Page]]

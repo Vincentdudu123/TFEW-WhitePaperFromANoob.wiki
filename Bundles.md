@@ -14,4 +14,4 @@ If we only count 5 star shards:
 
 
 
-[[TFEW-From Beginner to Giving Up]]
+[[Front Page]]
