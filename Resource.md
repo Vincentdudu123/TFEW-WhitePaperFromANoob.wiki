@@ -1,36 +1,22 @@
 
-The most valuable resources are cyber coins and shanix. Please use every opportunity to grind on these two.
+TFEW has a dizzying variety of resources. Among them, the absolute scarcest are Cyber Coins, Prime Sparks, and Weapon Shards, so whenever you get your hands on them, be sure to spend them carefully.
 
-## Cyber Coins
+### Cyber Coins
+Cyber Coins are a non-renewable, scarce resource that can only be obtained by completing achievements or purchasing bundles. Therefore, they are extremely valuable and require careful planning and management.
+1. **Be patient.**
+2. **Prioritize unlocking Build Bots and Research Lab slots** (High Priority).
+3. **Never spend them on speed-ups** of any kind (building upgrades, bot upgrades, or squad cooldowns).
+4. **Never spend them on Fuel Cells**, unless you have a very specific milestone in mind (such as pushing to hit 70,000 or 100,000 event points).
+5. **Once all Build Bots and Research Lab slots are unlocked**, it is recommended to save your Cyber Coins to quickly push bot levels during **Mayhem** events.
 
-The cyber coins are kinda non-sustainable resources which can only be obtained by fulfilling achievements or through [[Bundles]].
+### Z-Energon
+An essential resource! Z-Energon is used to unlock Research Lab slots, upgrade defensive buildings, level up bots, and upgrade bot abilities. It can be obtained by redeeming Shanix or by participating in weekly **Elimination Mode** battles.
 
-Therefore they are very valuable resources and needs to be taken good care of.
+### Ore-13
+Used to activate **Combiners**. It is especially needed during rapid leveling pushes or high-tier Alliance Wars. It can be obtained by redeeming Shanix.
 
-1. Be patient
-2. Spend coin on getting build bots/research lab spots (high priority)
-3. Don't spend on any skips (building, bots, squad cooldown)
-4. Don't spend on getting fuel cells unless it is intended to do so (getting 70k or 100k for example)
-5. If you get all build bots and research lab spots, it is recommended to use coins for power levelling bots during mayhem [[event]].
-
-## Z-Energon
-
-Important resource! Z-Energon is used for unlocking research lab slot, upgrading defense buildings, upgrading bot, upgrading bot's ability level.
-
-Can be obtained either using shanix or doing elimination mode battles every week.
-
-## Ore-13
-
-Used to activate combiner. Especially needed during power leveling or during high profile war.
-
-Can be obtained using shanix.
-
-## Sparks
-
-Used for upgrading bot's ability, primes, combat level, combiner. 
-
-Can be obtained using shanix.
-
+### Sparks
+Used to upgrade bot abilities, **Prime Cores**, **Combat Bots**, and **Combiners**. They can be obtained by redeeming Shanix.
 
 
 [[Front Page]]

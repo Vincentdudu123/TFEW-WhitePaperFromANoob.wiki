@@ -1,16 +1,13 @@
 
-This document lists some general tips if you want to level as soon as possible during your journey in TFEW.
-
-1. Be Patient!
-2. At the beginning of your TFEW career, focus on **events** rather than war performance. Reaching **z15 in mayhem mode** and scoring **37.5k** have higher priority.
-3. Focus more on good bots rather than titan rather than combiner rather than prime
-4. Get all **five** building bots and **four** research lab slots as soon as you can (use coins and z-energon when you have the chance)
-5. Upgrade your HQ (send two/three star bots to lvl21 as well) & resource (energon and alloy) storage
-6. Upgrade your research lab
-7. Keep your research lab (more tips in [[Bots and Squad]]) /build bots always busy
-8. Upgrade your scanner/radar to lvl 13
-9. Don't upgrade your wall at the beginning.
-
+1. **Be patient.** Without spending money, progression in this game takes a very long time—even after a full year of playing, you might still not reach HQ Level 18, and late-game building upgrades generally take at least half a month each. Patience is essential.
+2. **Focus on bots and events early on.** At the beginning of the game, concentrate on leveling up your bots and grinding events. Aim to push your Endurance event score past 37,500 points so you can join a 1.5-million-point alliance for much better rewards.
+3. **5-Star Shard Priority:** High-utility bots (Primary Squad) > Titans > Combiners > Secondary Squad.
+4. **Prioritize Build Bots and Research Slots.** Unlocking all 5 Build Bots and all 4 slots in the Research Lab is a high priority—spend your Cyber Coins and Z-Energon on them whenever you get the chance.
+5. **Rush your HQ.** Upgrade your HQ whenever you have the opportunity. Ignore your defensive buildings for now and prioritize upgrading your resource storages first so you can afford the HQ upgrades.
+6. **Upgrade your Research Lab.**
+7. **Keep your Research Lab busy 24/7.** Whenever you have downtime between major upgrades, use the slots to research level 10 and 20 breakthroughs for your low-level bots—these grant a substantial amount of HQ experience.
+8. **Upgrade your Radar to Level 13** and keep it at Level 13 for a while.
+9. **Save your walls for dead last.** Upgrade your walls only after everything else is done.
 
 
 [[Front Page]]
