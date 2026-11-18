@@ -12,11 +12,11 @@ This guide is largely based on personal experience and is intended for Free-to-P
 
 ## Contents 
 
-1. [[Setting Clear Stage-by-Stage Goals]]
-2. [[General Advice]]
-3. [[Resource]]
-4. [[Bots and Squad]]
-5. [[High-Tier Alliance War Requirements and Strategies]]
-6. [[Event]]
-7. [[Bundles]]
+1. [[Setting Clear Stage-by-Stage Goals]]
+2. [[General Advice]]
+3. [[Resource]]
+4. [[Bots and Squad]]
+5. [[High-Tier Alliance War Requirements and Strategies]]
+6. [[Event]]
+7. [[Bundles]]
 8. [[Abbreviations]]
